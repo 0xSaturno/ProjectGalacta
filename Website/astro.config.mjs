@@ -27,8 +27,11 @@ export default defineConfig({
 					items: [
 						{ label: 'Getting Started', slug: 'docs/getting-started' },
 						{ label: 'Mod Loader', slug: 'docs/mod-loader' },
-						{ label: 'Skin Swapping', slug: 'docs/skin-swapping' },
+						{ label: 'Skin Swapper', slug: 'docs/skin-swapping' },
+						{ label: 'Skin Swapper for Modders', slug: 'docs/skin-swapper-modding' },
 						{ label: 'Skin VFX', slug: 'docs/skin-vfx' },
+						{ label: 'Lobby Features', slug: 'docs/lobby-features' },
+						{ label: 'Extra Features', slug: 'docs/extra-features' },
 						{ label: 'Companion App', slug: 'docs/companion-app' },
 					],
 				},

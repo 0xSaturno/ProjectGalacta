@@ -3,21 +3,14 @@ title: Future Plans
 description: What's planned next for Project Galacta
 ---
 
-### Mod Loader
-
-- [X] Mods Load/Unload at anytime with a dedicated keybind. (Will still require a level change to apply modifications)
-
 ### Skin Swapper
 
-- [X] **Accessories tab** – managing accessories from the mesh they originally shipped with, so they can attach to any bones instead of just vanilla default position.
-- [ ] **Settings tab** – in-menu configuration, details tbd.
-- [ ] **Mod preview portraits** – showing a custom preview image per mod in the Skins list, not just its name. To be shipped from the mod author.
-- [ ] **Lobby support** – extending the Skin Swapper to work in lobby levels, not just matches and the practice range.
+- **Accessory transmog on weapon-attached accessories** – supporting heroes whose accessory is attached to a separate weapon model.
+- **Replay support** – letting the Skin Swapper target players in replays, so saved skins and auto-apply work there too.
 
 ### Modules
 
-- [ ] **Hero showcase camera controller** – letting players control the lobby's hero preview camera themselves.
-
+- **UI hero icons swapper** – showing a custom hero icon for the skin you have equipped, like the Skin Swapper does for meshes.
 ---
 
-None of this is guaranteed to ship in this form, it's the current direction, not a promise.
+None of this is guaranteed to ship in this form, it's the current direction, not a promise. For what's already released, see the [Changelog](../technical/changelog/).

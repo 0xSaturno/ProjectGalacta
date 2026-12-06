@@ -3,6 +3,47 @@ title: Changelog
 description: Version history for Project Galacta
 ---
 
+### v1.7.0 – Dec 6, 2026
+
+**Skin Swapper – Lobby support**
+- Swapped skins now show in the main lobby, Hero Gallery and Hero Select too, for compatible mods that include a lobby mesh. Your pick is shared between the lobby and battle.
+- The Skin Swapper opens from the wheel in the lobby with every tab: Skins, Materials, Morphs and Accessories. Lobby tab settings are saved separately from battle ones.
+- Skin VFX play on the lobby hero, and the **Skin VFX** wheel slot works in the lobby.
+
+**Galacta Cam (new)**
+- Move the hero display camera in the main lobby, Hero Gallery and Hero Select: turn it on from the **Galacta Cam** wheel slot, then use `J`/`L` (left/right), `I`/`K` (up/down) and `U`/`O` (closer/farther). Hold `Shift` to move faster.
+
+**Party Lobby Showcase (new)**
+- See your whole party together on the party screen: each friend's favorite hero sits next to yours with their name above. Only you see it.
+- Start or stop it with the squad button at the top right of the party screen.
+- Most of the party screen's UI is hidden while it's running. Use the eye button next to the squad button to show or hide it.
+- Optional auto-start: it starts by itself and refreshes when a friend joins or leaves. Off by default: **Settings → Others tab → Project Galacta section → Auto Lobby Showcase**.
+
+**Skin Swapper**
+- The Default card now shows the costume you're wearing instead of always the hero's default one.
+- Fixed the menu opening off-screen on ultrawide (32:9) resolutions.
+- Mod skin cards can show the mod's own portrait, for mods that include one.
+
+**Mod loader**
+- More reliable login detection.
+- Optional **Remount Mods After Reconnect**: when a network drop makes the game unload your mods, they're loaded again once you reconnect. Remounting can freeze the game for a moment, longer on slower PCs and with large mod libraries. Off by default: **Settings → Others tab → Project Galacta section → Remount Mods After Reconnect**.
+
+**Skeleton Relay**
+- Now also works in the short death replay during a match.
+
+**Controller support**
+- The wheel menu now follows the right stick.
+- The Skin Swapper and Skin VFX panel show the game's controller cursor: move it with the left stick, in matches and in the lobby.
+- New **Galacta Wheel Key** options for controllers: **L3**, **D-Pad Up** and **D-Pad Right** (the D-pad ones work in matches only).
+
+**Companion App**
+- Easier to read everywhere: hero and game costume names instead of ids, skins grouped by the costume they replace with badges for what each mod includes (**In match**, **Lobby**, **Portrait**, **VFX**), search that narrows to matching skins and effects, a slimmer Converter form, and faster mod scans.
+- The Companion App's mod converter now keeps a mod's lobby model, so converted skins show in the lobby too. Old converted mods will have to be converted again from their original mods.
+
+**For modders**
+- New optional **MeshToSwapLobby** slot in `GAL_ModSkinConfig` for the skin's lobby mesh. The Companion App reads, checks and writes it.
+- New optional **CustomPortrait** slot in `GAL_ModSkinConfig` (a custom hero portrait UI texture next to the mesh) for the skin's card in the Skin Swapper. The Companion App reads, checks and writes it; the converter can't add one.
+
 ### v1.6.0 – Nov 26, 2026
 
 **Skin VFX (new mod type)**
@@ -107,7 +148,7 @@ Thank you for 1,000+ endorsements and 100,000+ downloads! This update brings a f
 - Manifests written by older versions keep working and load as the base form.
 
 **For modders**
-- The SkinConfig template has a new `TargetSculptID` property. Leave it at `0` for regular skins; set it to target a specific form. Put one mesh and one config per form in the same mod folder to ship them as one skin. See [Skin Swapping → For modders](../../docs/skin-swapping/#heroes-with-multiple-forms-1).
+- The SkinConfig template has a new `TargetSculptID` property. Leave it at `0` for regular skins; set it to target a specific form. Put one mesh and one config per form in the same mod folder to ship them as one skin. See [Skin Swapper for Modders → Heroes with multiple forms](../../docs/skin-swapper-modding/#heroes-with-multiple-forms).
 - Existing base form Skin Configs need no changes.
 
 ### v1.2.2 – Sep 18, 2026

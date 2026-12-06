@@ -70,6 +70,58 @@
 	}
 }
 
+/* Homepage status pill: centred, tinted and with a pulsing dot, colour picked by data-state. */
+.sl-markdown-content .pg-status-row {
+	display: flex;
+	justify-content: center;
+	scroll-margin-top: 6rem;
+}
+
+.sl-markdown-content .pg-status {
+	--pg-status: var(--sl-color-green);
+	display: inline-flex;
+	align-items: center;
+	gap: 0.6em;
+	margin: 0;
+	padding: 0.45em 1.1em;
+	border: 1px solid color-mix(in srgb, var(--pg-status) 45%, transparent);
+	border-radius: 999px;
+	background: color-mix(in srgb, var(--pg-status) 12%, transparent);
+	color: var(--sl-color-white);
+	font-size: var(--sl-text-sm);
+}
+
+.sl-markdown-content .pg-status strong {
+	color: var(--pg-status);
+}
+
+.pg-status::before {
+	content: '';
+	flex: none;
+	width: 0.6em;
+	height: 0.6em;
+	border-radius: 50%;
+	background: var(--pg-status);
+	animation: pg-status-pulse 2s ease-out infinite;
+}
+
+@keyframes pg-status-pulse {
+	0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--pg-status) 70%, transparent); }
+	100% { box-shadow: 0 0 0 0.6em transparent; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.pg-status::before { animation: none; }
+}
+
+.pg-status[data-state='issues'] {
+	--pg-status: var(--sl-color-orange);
+}
+
+.pg-status[data-state='broken'] {
+	--pg-status: var(--sl-color-red);
+}
+
 /* "What's included" cards: Starlight cycles accent colours per card
    (orange/purple/green/red/blue). Pin every card to the first one's orange. */
 .sl-markdown-content .card-grid > .card:nth-child(n) {

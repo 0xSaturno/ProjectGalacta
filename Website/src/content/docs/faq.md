@@ -23,13 +23,11 @@ None of this means your mods failed to load, or that the Companion App is broken
 
 ### I'm a modder, how do I make my mod Skin Swapper-compatible?
 
-See [Skin Swapping → For modders](../docs/skin-swapping/#for-modders).
+See [Skin Swapper for Modders](../docs/skin-swapper-modding/).
 
 ### Is it a virus?
 
 No. Only download it from the official [NexusMods](https://www.nexusmods.com/marvelrivals/mods/12806) or [GitHub Releases](https://github.com/0xSaturno/ProjectGalacta/releases) pages, never a reupload.
-
-GalactaCompanionApp.exe VirusTotal scan: [link](https://www.virustotal.com/gui/file/161ee1f278861db4bae23d3022556f191f1d86bca62b669a91a6399477a6871b?nocache=1).
 
 ### Why closed source?
 
@@ -39,7 +37,7 @@ Two reasons:
 
 ### Does this work on Linux?
 
-Yes, it does.
+Yes. The Companion App also has a native Linux build.
 
 ### How do I know it's working?
 
@@ -47,7 +45,7 @@ See [Getting Started → Verifying it works](../docs/getting-started/#verifying-
 
 ### Will it break with game updates?
 
-Developed and tested for 3 seasons now, never needed an update to survive a patch, weekly or seasonal. Now that it's public though, there's a chance NetEase tries to take it down. No guarantees.
+Developed and tested since Season 7, never needed an update to survive a patch, weekly or seasonal. Check the [status on the homepage](/#status) to see if it's working on the current season.
 
 ### Can you add X feature to Project Galacta?
 
@@ -60,7 +58,23 @@ Any compatible mod mounts either way, that's the Mod Loader's job, Companion App
 
 Regular skin mods (not built for the Skin Swapper) work as usual once mounted: they replace the vanilla mesh directly, <u>no Companion App involved</u>.
 
-Skin Swapper-compatible mods are different: they don't replace anything on their own, they add a mesh alongside it. That mod still mounts fine without the Companion App, but it won't be listed in the Skin Swapper menu until the app has scanned it and generated a valid manifest entry for it.
+Skin Swapper-compatible mods are different: they don't replace anything on their own, they add a mesh alongside it. That mod still mounts fine without the Companion App, but it won't be listed in the Skin Swapper menu until the app has scanned it and generated a valid manifest entry for it. The same goes for [Skin VFX](../docs/skin-vfx/) mods.
+
+### Other players' custom skins only walk and run, no abilities or emotes
+
+Turn on **Skeleton Relay** in **Settings → Others tab → Project Galacta section**. For hair and cloth physics too, set the game's **Model Detail** to **Ultra**. See [Extra Features → Skeleton Relay](../docs/extra-features/#skeleton-relay).
+
+### Does it work in replays?
+
+Yes, including after skipping or rewinding. The Skin Swapper can't target players in replays yet, see [Known Issues](../known-issues/).
+
+### The Skin Swapper doesn't open with P
+
+P now opens the Galacta wheel: hold it, move toward **Skin Swapper** and release. If the game's voice chat menu also uses P, rebind one of them. See [Getting Started → The Galacta wheel](../docs/getting-started/#the-galacta-wheel).
+
+### Why mods are not working with the Performance DLC enabled?
+
+The Performance DLC build of the game needs its own signature bypass. To play with mods on that build, install the [Performance DLC compatible SIG Bypasser](https://www.nexusmods.com/marvelrivals/mods/14652). Without the Performance DLC, keep using the regular [Rivals SIG Bypasser](https://www.nexusmods.com/marvelrivals/mods/2940).
 
 ### My game crashes after mod loading, joining a match, selecting a hero, etc.
 
