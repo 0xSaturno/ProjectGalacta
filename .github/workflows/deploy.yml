@@ -16,16 +16,23 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  # Separate jobs: deploy-pages in the same job as the upload can miss the fresh artifact,
+  # and a re-run there uploads a second one. Split, a failed deploy re-runs on its own.
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: withastro/action@v3
         with:
           path: ./Website
           node-version: 22
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - uses: actions/deploy-pages@v4
         id: deployment
