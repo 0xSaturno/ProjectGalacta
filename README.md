@@ -9,23 +9,27 @@ No game files are modified on disk; mods are mounted at runtime after login.
 
 ## Features
 
-- Mod Loader — native blueprint mounting for any mod packages, with robust anti-cheat/security checks.
-- In-game Skin Swapper — browse and apply installed mesh mods per hero, with a live preview grid.
-- Persistent preferences — skin and morph choices saved per hero/costume.
-- Morph target sliders — adjust shape keys live for meshes that ship them.
-- Skin Companion App — scans your mods folder and builds the manifest the skin swapper module reads. No manual file editing.
+- Mod Loader — native blueprint mounting for any mod packages, with robust anti-cheat/security checks. Toggle mods without restarting, and optionally remount them after a reconnect.
+- Battle & lobby Skin Swapper — browse and apply installed mesh mods per hero, in matches, the main lobby, Hero Gallery and Hero Select. Skin, material, morph and accessory choices are saved per hero/costume.
+- Skin VFX — Project Galacta's own mod type that attaches effects to a hero's bones while a skin is worn, built with the VFX Lab addon.
+- Lobby features — Galacta Cam to move the hero camera, and a Party Lobby Showcase that shows your whole party on the matchmaking screen.
+- Skeleton Relay — other players' custom-skeleton skin mods play their abilities and emotes on your screen, not just walking and running.
+- Galacta wheel — one quick menu for everything, with mouse and controller support.
+- Companion App — scans your mods folder and builds the manifests the Skin Swapper and Skin VFX read, converts regular skin mods to Skin Swapper ones, and builds Skin VFX mods.
 
 ## Requirements
 
 - [Rivals SIG Bypasser](https://www.nexusmods.com/marvelrivals/mods/2940) to load the Project Galacta mod
-- For the Companion App: Windows 10/11 and [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+  - Playing on the Performance DLC build? Use the [Performance DLC compatible SIG Bypasser](https://www.nexusmods.com/marvelrivals/mods/14652) instead.
+- For the Companion App: Windows 10/11 with the [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0), or the native Linux build
 
 ## Installation
 
-1. Download the latest mod and companion app from [Releases](https://github.com/0xSaturno/ProjectGalacta/releases/latest).
-2. Extract the ProjectGalacta mod container (`.pak, .ucas, .utoc`) into your game's Paks folder.
-3. Run the Companion App and scan your game for compatible mods.
-4. Launch the game and log in. Mods are mounted after login, then press **P** in a match to open the swapper.
+1. Remove other mod unblocking solutions, keep only the SIG Bypasser installed.
+2. Download the latest mod and companion app from [Releases](https://github.com/0xSaturno/ProjectGalacta/releases/latest).
+3. Extract the ProjectGalacta mod container (`.pak, .ucas, .utoc`) into your game's **Mods** folder.
+4. Run the Companion App and scan your game for compatible mods.
+5. Launch the game and log in. Mods are mounted after login, then hold **P** to open the Galacta wheel and pick a slot.
 
 ## Documentation
 
@@ -35,7 +39,7 @@ For in-depth guides, technical breakdowns, and FAQ, see the [Project Galacta web
 
 - Client-side visuals only. No gameplay logic, hitboxes, or competitive advantage.
 - Safer than other solutions since the system relies on native Unreal Engine / Rivals Blueprint's code only.
-- Project Galacta's mod loader intentionally blocks any config and CameraShake mods to comply with [Marvel Rivals' ToS](https://www.marvelrivals.com/guide/1214569/).
+- Project Galacta's mod loader intentionally blocks config, CameraShake, environment and encrypted mods to comply with [Marvel Rivals' ToS](https://www.marvelrivals.com/guide/1214569/).
 
 ## Credits
 
