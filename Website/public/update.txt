@@ -3,3 +3,7 @@ v1.7.1
 <Gray>Gray</> <Bold>Bold</> <B>B</>
 
 Normal text after a blank line.
+Test line 5
+6
+7
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
