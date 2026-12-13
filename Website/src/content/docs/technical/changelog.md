@@ -3,6 +3,28 @@ title: Changelog
 description: Version history for Project Galacta
 ---
 
+### v1.7.1 – Dec 13, 2026
+
+**Skin Swapper**
+- Skins made for a hero's other form (for example Magik's Darkchylde) now show in the lobby's Skins tab when the Hero Gallery shows that form.
+- Fixed some skins turning invisible in the Hero Gallery after switching forms (for example Magik's new costume).
+
+**Skin VFX**
+- Skin VFX mods made for a hero's default costume now work on all of that hero's costumes. Mods made for another costume or for one specific skin mod still show only there.
+- Effects can be turned on or off per costume. What you set on the default costume applies to the others, until you change it on one of them: that costume then keeps its own setting.
+- Fixed weapon effects staying visible when an emote hides the hero's weapon (for example Magik's sword).
+
+**Update notice (new)**
+- When a newer version of Project Galacta is out, a small popup on the login screen tells you what's new and links to the download page. **Not now** hides it until the next version.
+
+**Companion App**
+- Each skin in the **Heroes** tab has a **Delete** button that removes its mod's files from your mods folder (click twice to confirm).
+- Fixed the "Fix your converted mods" popup growing taller than the window with many mods, which hid its buttons. The mod list now scrolls.
+- The app tells you on launch when a new version is out and links to the download page. You can also check from **Settings → Check for updates**.
+
+**VFX Lab**
+- Closing the VFX Lab no longer loses your setup: reopen it in the same level and your entries come back.
+
 ### v1.7.0 – Dec 6, 2026
 
 **Skin Swapper – Lobby support**
