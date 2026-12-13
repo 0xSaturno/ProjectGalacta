@@ -1,9 +1,4 @@
 v1.7.1
-<R>Red</> <Orange>Orange</> <Player>Player</> <Yellow>Yellow</> <Blue>Blue</>
-<Gray>Gray</> <Bold>Bold</> <B>B</>
-
-Normal text after a blank line.
-Test line 5
-6
-7
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+Skin VFX mods now work on all of a hero's costumes.
+Fixed skins turning invisible in the Hero Gallery.
+New: this popup tells you when an update is out.
