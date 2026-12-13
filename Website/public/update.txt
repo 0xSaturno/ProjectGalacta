@@ -1,2 +1,5 @@
 v1.7.1
-Skin VFX mods now work on every costume of their hero, and several invisible skins are fixed.
+<R>Red</> <Orange>Orange</> <Player>Player</> <Yellow>Yellow</> <Blue>Blue</>
+<Gray>Gray</> <Bold>Bold</> <B>B</>
+
+Normal text after a blank line.
