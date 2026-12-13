@@ -1,0 +1,2 @@
+v1.7.1
+Skin VFX mods now work on every costume of their hero, and several invisible skins are fixed.
