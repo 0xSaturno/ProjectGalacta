@@ -1,4 +1,4 @@
-name: Deploy to GitHub Pages
+name: Deploy to Cloudflare Pages
 
 on:
   push:
@@ -8,31 +8,43 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
   cancel-in-progress: true
 
 jobs:
-  # Separate jobs: deploy-pages in the same job as the upload can miss the fresh artifact,
-  # and a re-run there uploads a second one. Split, a failed deploy re-runs on its own.
+  # Separate jobs: a failed deploy re-runs on its own against the same built artifact.
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: withastro/action@v3
+      - uses: actions/setup-node@v4
         with:
-          path: ./Website
           node-version: 22
+          cache: npm
+          cache-dependency-path: Website/package-lock.json
+      - run: npm ci
+        working-directory: Website
+      - run: npm run build
+        working-directory: Website
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: Website/dist
+          if-no-files-found: error
 
   deploy:
     needs: build
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/deploy-pages@v4
-        id: deployment
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: dist
+      # Project name must match the Pages project created in the dashboard (Direct Upload).
+      - uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist --project-name=projectgalacta --branch=main --commit-hash=${{ github.sha }}
