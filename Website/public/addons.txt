@@ -1,0 +1,2 @@
+PG-ADDONS
+Test|/Game/Marvel/ProjectGalacta/Addons/Test/GAL_Addon.GAL_Addon_C|match|auto|fb69f328b214ea4ea4cbd9bcf63e197c|1076ce658c1f647c8f45b2b8f13997b5

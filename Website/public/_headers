@@ -1,5 +1,8 @@
 /integrity.txt
   Cache-Control: no-store
 
+/addons.txt
+  Cache-Control: no-store
+
 /update.txt
   Cache-Control: no-cache
