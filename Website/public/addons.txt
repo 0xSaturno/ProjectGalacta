@@ -1,2 +1,2 @@
 PG-ADDONS
-MyAddon|/Game/Marvel/ProjectGalacta/Addons/MyAddon/GAL_Addon.GAL_Addon_C|match|key:F9|212cc7f8f7fa690c5dc247eda6650fa3|57cb02dbff9f95875514c8c3bde8724a
+MyAddon|/Game/Marvel/ProjectGalacta/Addons/MyAddon/GAL_Addon.GAL_Addon_C|match|key:F9|885fac551b2e4962ecb3d7a1b88d491a|d4a69776af436b3ff19731104c9b1f3f
