@@ -3,6 +3,39 @@ title: Changelog
 description: Version history for Project Galacta
 ---
 
+### v1.8.0 – Dec 29, 2026
+
+**Hero UI Swapper (new)**
+- Hero icon mods can now show only on the costumes they were made for, and switch by themselves when you change costume or form. They cover your in-match hero icon and the scoreboard (for now).
+- Teammates get your icon packs on the scoreboard too. A switch does the same for the enemy team (off by default). Only you see it.
+
+**Replays**
+- The Skin Swapper, Skin VFX and Hero UI Swapper now work in replays.
+- You can give other players a skin too: open the Skin Swapper while watching them. It lasts until you leave the replay.
+
+**Skin Swapper**
+- Morph sliders are now shared between matches and the lobby. If yours were different, the match values are kept.
+- With **Forms follow the base skin** on, picking a skin on the base form now also resets the hero's other forms. To give a form a different skin, pick it on that form afterwards.
+- Fixed **Default** showing the modded skin after a hero changed form and back (for example White Fox's ultimate).
+- Fixed your lobby choices not showing during MVP animations.
+
+**Mod Loader**
+- Improved security: Project Galacta now verifies its own files and only runs from official, unmodified ones.
+- Certain mods that give an unfair advantage are now blocked. If you get a warning about one, remove it before playing again.
+
+**Companion App**
+- The app can now update itself with **Update now**, starting with the update after this one.
+- The **Convert** tab now takes hero icon mods, and each hero in the **Heroes** tab has a **Hero UI** tab to turn icon packs on or off.
+
+**VFX Lab**
+- Re-released for this version: download it again, the old one doesn't work with v1.8.0.
+
+**General**
+- New settings: **Mute Title Voice Line** (the Galacta voice line at game start) and **Hide Watermark** (the version text in the corner).
+
+**For modders**
+- The uassets of Project Galacta's UI audio samples are now available to download, so you can make custom audio packs.
+
 ### v1.7.1 – Dec 13, 2026
 
 **Skin Swapper**
