@@ -1,4 +1,5 @@
-v1.7.1
-Skin VFX mods now work on all of a hero's costumes.
-Fixed skins turning invisible in the Hero Gallery.
-New: this popup tells you when an update is out.
+v1.8.0
+New: hero icon mods that switch with your costume.
+Skins, Skin VFX and icon mods now work in replays.
+Morph sliders now carry over to the lobby.
+And more, check website for full changelog.
