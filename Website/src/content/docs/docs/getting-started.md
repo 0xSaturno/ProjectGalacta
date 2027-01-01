@@ -21,7 +21,7 @@ Basic setup for the Mod Loader:
 
 ## Verifying it works
 
-- Project Galacta will show its title logo after intro movies. If you see that, the mod is working.
+- Project Galacta will show its title logo after intro movies. If you see that, the mod is working. Don't want the voice line that plays with it? [Mute it](../extra-features/#sounds-and-watermark).
 ![Mod installed in mods folder](../../../assets/getting-started/pg-title.png)
 - After logging in, a popup message will confirm the successful mod mounting.
 ![Mods mounted after login](../../../assets/getting-started/pg-mods_loaded.png)
