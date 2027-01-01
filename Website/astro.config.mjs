@@ -30,9 +30,11 @@ export default defineConfig({
 						{ label: 'Skin Swapper', slug: 'docs/skin-swapping' },
 						{ label: 'Skin Swapper for Modders', slug: 'docs/skin-swapper-modding' },
 						{ label: 'Skin VFX', slug: 'docs/skin-vfx' },
+						{ label: 'Hero UI Swapper', slug: 'docs/hero-ui-swapper' },
 						{ label: 'Lobby Features', slug: 'docs/lobby-features' },
 						{ label: 'Extra Features', slug: 'docs/extra-features' },
 						{ label: 'Companion App', slug: 'docs/companion-app' },
+						{ label: 'Mod Compatibility Notice', slug: 'docs/mod-compatibility-notice' },
 					],
 				},
 				{

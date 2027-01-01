@@ -128,3 +128,11 @@
 	--sl-card-border: var(--sl-color-orange);
 	--sl-card-bg: var(--sl-color-orange-low);
 }
+
+/* Caution boxes: the site's exclamation icon instead of Starlight's triangle */
+.starlight-aside--caution .starlight-aside__icon {
+	background: url('../assets/icons/exclamation.webp') center / contain no-repeat;
+}
+.starlight-aside--caution .starlight-aside__icon path {
+	display: none;
+}
